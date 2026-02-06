@@ -1,5 +1,5 @@
 [project]
-name = "mcp-kql-server"
+name = "iflow-mcp_4r9un-mcp-kql-server"
 version = "2.1.0"
 description = "AI-Powered MCP server for KQL query execution with Natural Language to KQL (NL2KQL) conversion, intelligent schema memory, RAG-enhanced context assistance, and semantic search capabilities"
 authors = [{ name = "Arjun Trivedi", email = "arjuntrivedi42@yahoo.com" }]
